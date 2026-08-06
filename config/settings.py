@@ -47,6 +47,8 @@ INSTALLED_APPS = [
     
     'apps.accounts',
     'apps.transactions',
+    'apps.gateways',
+    'apps.payments',
 ]
 
 MIDDLEWARE = [
